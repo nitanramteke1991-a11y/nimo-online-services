@@ -11,3 +11,5 @@
 .portal-section{padding:76px max(8vw,24px);background:#fff}.portal-grid{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.portal-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:21px;background:#fff;border:1px solid var(--line);border-radius:15px;transition:.2s}.portal-card:hover{transform:translateY(-3px);border-color:#e99bc1;box-shadow:0 12px 28px #8c285016}.portal-card>span{font-size:25px}.portal-card strong{font-size:17px}.portal-card small{color:var(--muted);font-size:13px}.portal-card b{color:var(--deep);font-size:12px;margin-top:4px}.portal-note{max-width:1050px;margin:20px auto 0;text-align:center;font-size:12px;color:var(--muted)}
 @media(max-width:850px){.portal-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.portal-section{padding:55px 20px}.portal-grid{grid-template-columns:1fr;gap:10px}.portal-card{padding:17px}.card-link{font-size:12px}}
+
+.contact-number{font-size:18px!important;font-weight:700;margin:4px 0 14px!important}.contact-number a{color:var(--deep)}.contact-number a:hover{text-decoration:underline}
