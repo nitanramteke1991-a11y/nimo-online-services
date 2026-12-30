@@ -13,3 +13,7 @@
 @media(max-width:640px){.portal-section{padding:55px 20px}.portal-grid{grid-template-columns:1fr;gap:10px}.portal-card{padding:17px}.card-link{font-size:12px}}
 
 .contact-number{font-size:18px!important;font-weight:700;margin:4px 0 14px!important}.contact-number a{color:var(--deep)}.contact-number a:hover{text-decoration:underline}
+
+/* Visible branded banner image */
+.site-banner{width:min(100% - 40px,1440px);margin:24px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 14px 36px #8c28501a}.site-banner img{display:block;width:100%;height:auto;}
+@media(max-width:640px){.site-banner{width:calc(100% - 24px);margin:12px auto 0;border-radius:14px}.site-banner img{min-height:150px;object-fit:cover;object-position:left center}}
