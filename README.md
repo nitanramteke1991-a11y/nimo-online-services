@@ -1,25 +1,33 @@
-# NiMo Online Services — Free Website Source
+# NiMo Online Services — वेबसाइट
 
-ही एक static website आहे. HTML, CSS आणि JavaScript वापरले आहेत. कोणतेही paid theme किंवा paid plugin नाही.
+ही GitHub Pages वर चालणारी मोफत, static आणि मोबाईलसाठी अनुकूल वेबसाइट आहे. HTML, CSS आणि JavaScript वापरले आहेत; स्वतंत्र paid hosting किंवा backend आवश्यक नाही.
+
+## वेबसाइटमध्ये काय आहे
+- मराठी मुख्यपृष्ठ आणि NiMo ब्रँडिंग
+- सेवा विभाग आणि सेवा शोधण्याची सुविधा
+- प्रमाणपत्रे, पॅन, मतदार सेवा, जमीन अभिलेख, वाहन/परवाने, विमा आणि योजना यांची माहिती
+- अधिकृत सरकारी पोर्टल्सकडे थेट बाह्य लिंक
+- योजना व अपडेट विभाग
+- NiMo बद्दल आणि संपर्क विभाग
+- मोबाईल नेव्हिगेशन, keyboard focus आणि screen-reader साठी search status
+- SEO description आणि social sharing metadata
 
 ## फाईल्स
 - `index.html` — वेबसाइटचा मजकूर व रचना
-- `style.css` — pink/white design आणि mobile responsive layout
-- `script.js` — mobile menu, service search आणि footer year
+- `style.css` — गुलाबी/पांढरी थीम आणि responsive layout
+- `script.js` — मोबाइल मेनू, सेवा शोध आणि footer year
+- `CNAME` — पुढे custom domain जोडण्यासाठी `nimo.org.in`
 
-## GitHub Pages
-1. Repository → Settings → Pages उघडा.
-2. Build and deployment मध्ये `Deploy from a branch` निवडा.
-3. Branch `main`, folder `/ (root)` निवडून Save करा.
-4. वेबसाइटचा पत्ता: `https://nitanramteke1991-a11y.github.io/nimo-online-services/`
+## GitHub Pages वेबसाइट
+https://nitanramteke1991-a11y.github.io/nimo-online-services/
 
-## स्वतःचे nimo.org.in डोमेन
-GitHub Pages वर custom domain जोडता येतो; GoDaddy मध्ये DNS नोंदी बदलणे आवश्यक आहे. DNS बदलण्यापूर्वी GitHub Pages मधील Custom domain सूचना तंतोतंत पाळा. डोमेनची वार्षिक नोंदणी/नूतनीकरण फी GoDaddy कडे वेगळी लागू राहते.
+## पुढील टप्पा: GoDaddy custom domain
+वेबसाइटची सामग्री आणि तपासणी पूर्ण झाल्यावर GitHub Pages Settings मध्ये Custom domain म्हणून `nimo.org.in` सेट करा आणि मग GoDaddy DNS नोंदी अधिकृत सूचनांनुसार बदला. DNS बदलण्यापूर्वी विद्यमान MX/TXT ईमेल नोंदी हटवू नका. DNS प्रसारित होण्यासाठी वेळ लागू शकतो.
 
-## अजून भरायची माहिती
-- WhatsApp बटणासाठी व्यावसायिक WhatsApp क्रमांक जोडायचा आहे.
-- हवे असल्यास सेवा-निहाय अधिकृत अर्ज लिंक, शुल्क, आवश्यक कागदपत्रे आणि नवीन अपडेट्स भरायचे आहेत.
-- सध्याच्या नमुन्यात कोणतेही फोन नंबर किंवा सेवा शुल्क बनवून दिलेले नाहीत.
+## अजून जोडायची माहिती
+- फोन/WhatsApp क्रमांक — मालकाकडून अधिकृत क्रमांक मिळाल्यावरच जोडायचा.
+- नवीन योजना व बातम्या — प्रकाशित करण्यापूर्वी अधिकृत स्रोतावरून पडताळणी करायची.
+- सेवा शुल्क/कागदपत्रे — संबंधित अधिकृत पोर्टलवरून तपासूनच प्रसिद्ध करायची.
 
 ## महत्त्वाची सूचना
-ही माहितीपर खासगी वेबसाइट आहे; शासकीय वेबसाइट नाही. सरकारी सेवा/पात्रता/शुल्क यासाठी अधिकृत पोर्टल तपासावे.
+ही खासगी माहितीपर वेबसाइट आहे; शासकीय संकेतस्थळ नाही. अधिकृत अर्ज, पात्रता, नियम आणि शुल्कासाठी संबंधित सरकारी पोर्टल तपासा. वेबसाइटवरील बाह्य लिंक संबंधित सरकारी विभागांच्या संकेतस्थळांकडे नेतात.
