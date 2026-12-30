@@ -17,3 +17,19 @@
 /* Visible branded banner image */
 .site-banner{width:min(100% - 40px,1440px);margin:24px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 14px 36px #8c28501a}.site-banner img{display:block;width:100%;height:auto;}
 @media(max-width:640px){.site-banner{width:calc(100% - 24px);margin:12px auto 0;border-radius:14px}.site-banner img{min-height:150px;object-fit:cover;object-position:left center}}
+
+
+/* NiMo custom government-service and social banners */
+.gov-banner-wrap{max-width:1050px;margin:0 auto 26px;border-radius:18px;overflow:hidden;box-shadow:0 12px 28px #8c285014}
+.gov-banner-wrap img{display:block;width:100%;height:auto}
+.social-banner-grid{max-width:1000px;margin:0 auto 22px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.social-banner{min-height:112px;padding:20px 22px;border-radius:16px;display:flex;align-items:center;gap:15px;color:#fff;box-shadow:0 12px 26px #5c234014;transition:.2s}
+.social-banner:hover{transform:translateY(-3px)}
+.facebook-banner{background:linear-gradient(120deg,#263f87,#4267b2)}
+.whatsapp-banner{background:linear-gradient(120deg,#087b55,#20a56f)}
+.social-symbol{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#ffffff24;display:grid;place-items:center;font:800 27px Manrope,sans-serif}
+.social-banner strong,.social-banner small{display:block}
+.social-banner strong{font-size:17px}
+.social-banner small{font-size:12px;color:#ffffffdf}
+.social-banner b{margin-left:auto;white-space:nowrap;font-size:12px}
+@media(max-width:640px){.gov-banner-wrap{margin-bottom:18px;border-radius:12px}.social-banner-grid{grid-template-columns:1fr;gap:10px}.social-banner{min-height:94px;padding:15px}.social-banner b{font-size:11px}.social-banner strong{font-size:15px}}
