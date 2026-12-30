@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+<title id="title">NiMo Online Services banner</title><desc id="desc">निमो ऑनलाईन सेंटर, सर्व ऑनलाइन सेवा एकाच ठिकाणी, भंगाराम तळोधी आणि फोन क्रमांक 8698648634</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0f7"/><stop offset="1" stop-color="#f6c2dc"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ef70ad"/><stop offset="1" stop-color="#9d185b"/></linearGradient></defs>
+<rect width="1600" height="460" rx="34" fill="url(#bg)"/><circle cx="1390" cy="60" r="230" fill="#fff" opacity=".36"/><circle cx="1500" cy="390" r="190" fill="#d63384" opacity=".10"/><path d="M0 370 Q360 260 690 390 T1300 340 T1600 390 V460 H0Z" fill="#d63384" opacity=".08"/>
+<rect x="88" y="88" width="250" height="250" rx="58" fill="url(#pink)"/><text x="213" y="242" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="86" font-weight="800">NiMo</text>
+<text x="400" y="145" fill="#9d185b" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5">NIMO ONLINE SERVICES</text>
+<text x="395" y="225" fill="#30202a" font-family="Noto Sans Devanagari, Mangal, sans-serif" font-size="54" font-weight="800">निमो ऑनलाईन सेंटर</text>
+<text x="400" y="292" fill="#c72c7b" font-family="Noto Sans Devanagari, Mangal, sans-serif" font-size="36" font-weight="700">सर्व ऑनलाइन सेवा एकाच ठिकाणी!</text>
+<rect x="400" y="330" width="520" height="58" rx="18" fill="#fff" opacity=".88"/><text x="430" y="368" fill="#5c3348" font-family="Noto Sans Devanagari, Mangal, sans-serif" font-size="24">📍 भंगाराम तळोधी, ता. गोंडपिपरी, जि. चंद्रपूर</text>
+<rect x="1110" y="285" width="390" height="92" rx="24" fill="#fff"/><text x="1150" y="326" fill="#9d185b" font-family="Arial,sans-serif" font-size="22" font-weight="700">CALL / WHATSAPP</text><text x="1150" y="360" fill="#30202a" font-family="Arial,sans-serif" font-size="31" font-weight="800">8698648634</text>
+<g fill="#fff" opacity=".72"><circle cx="1200" cy="110" r="42"/><circle cx="1300" cy="165" r="20"/><circle cx="1450" cy="220" r="30"/></g>
+</svg>
